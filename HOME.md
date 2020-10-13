@@ -97,10 +97,23 @@
 
 ----
 
-# 补充B:  相关链接
+# 补充B:  相关链接及成果物下载
 
 - [作业要求及说明](https://www.notion.so/050256d18e7a4dbda8e6aef8ad90be5e)
 
-----
+- 成果物下载
+
+  > - 产品设计初稿效果图：
+  >   - 链接：https://pan.baidu.com/s/1iaGtnVcZe4s8IhEr12CUUw 
+  >   - 提取码：zl6b 
+  > - 需求文档：
+  >   - 链接：https://pan.baidu.com/s/1OwIP6nal0buwsSrUEbMLrQ 
+  >   - 提取码：4me4 
+
+---
+
+
+
+
 
  
